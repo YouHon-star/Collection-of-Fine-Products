@@ -1,0 +1,98 @@
+@use 'tailwindcss/base';
+@use 'tailwindcss/components';
+@use 'tailwindcss/utilities';
+
+@layer base {
+  :root {
+    --background: 37 100% 97%;
+    --foreground: 0 0% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 12%;
+    --primary: 31 93% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 37 32% 92%;
+    --secondary-foreground: 0 0% 12%;
+    --muted: 37 32% 92%;
+    --muted-foreground: 0 0% 55%;
+    --accent: 122 39% 50%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72.22% 50.59%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 37 32% 87%;
+    --input: 37 32% 87%;
+    --ring: 31 93% 60%;
+    --radius: 0.75rem;
+    --chart-1: 31 93% 60%;
+    --chart-2: 122 39% 50%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 0 0% 12%;
+    --sidebar-primary: 31 93% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 37 32% 92%;
+    --sidebar-accent-foreground: 0 0% 12%;
+    --sidebar-border: 37 32% 87%;
+    --sidebar-ring: 31 93% 60%;
+  }
+
+  .dark {
+    --background: 0 0% 12%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 15%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 15%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 31 93% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 20%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 64%;
+    --accent: 122 39% 50%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 85.7% 97.3%;
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 31 93% 60%;
+    --chart-1: 31 93% 60%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --sidebar-background: 0 0% 12%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 31 93% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 20%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 0 0% 20%;
+    --sidebar-ring: 31 93% 60%;
+  }
+}
+
+@layer utilities {
+  .bg-gradient-warm {
+    background: linear-gradient(180deg, #FFCC80 0%, #F8A13D 60%, #F5D0A9 100%);
+  }
+
+  .bg-gradient-bronze {
+    background: linear-gradient(145deg, #D9A066 0%, #B87333 100%);
+  }
+
+  .bg-gradient-silver {
+    background: linear-gradient(145deg, #E2E8F0 0%, #CBD5E1 100%);
+  }
+
+  .bg-gradient-gold {
+    background: linear-gradient(145deg, #FDE68A 0%, #E6A23C 100%);
+  }
+
+  .bg-gradient-dark {
+    background: linear-gradient(145deg, #2D2D2D 0%, #1A1A1A 100%);
+  }
+}

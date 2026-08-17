@@ -1,0 +1,5 @@
+export default definePageConfig({
+  navigationBarTitleText: '已收集个人信息清单',
+  enableShareAppMessage: true,
+  enableShareTimeline: true,
+})
